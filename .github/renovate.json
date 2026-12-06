@@ -1,4 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>hakulab/devkit#v3"]
+  "extends": ["github>hakulab/devkit#v3"],
+  "homebrew": {
+    "enabled": false
+  }
 }
