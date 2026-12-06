@@ -3,9 +3,9 @@
 class Kiln < Formula
   desc "Fast static site generator written in Rust"
   homepage "https://github.com/hakulab/kiln"
-  url "https://github.com/hakulab/kiln/releases/download/v1.0.1/kiln-extended-x86_64-unknown-linux-gnu.tar.gz"
-  version "1.0.1"
-  sha256 "69c6f474322987d0d1592d1193158076fccc982d5211ebf5122996c747a34406"
+  url "https://github.com/hakulab/kiln/releases/download/v1.1.0/kiln-extended-x86_64-unknown-linux-gnu.tar.gz"
+  version "1.1.0"
+  sha256 "a2d29432630c144adcd2cd158b55c2834e51a41497089b465749646930321383"
   license "MIT"
 
   depends_on "dav1d"
@@ -15,8 +15,8 @@ class Kiln < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/hakulab/kiln/releases/download/v1.0.1/kiln-extended-aarch64-apple-darwin.tar.gz"
-      sha256 "612560e67060660d33d903513a05165b2fbe471899dbe102c82b929d7c2bd182"
+      url "https://github.com/hakulab/kiln/releases/download/v1.1.0/kiln-extended-aarch64-apple-darwin.tar.gz"
+      sha256 "bd091d78c51fcb0c678d297be9a463a755644bdfa7c3e8d150ba759d4c7cd799"
     end
   end
 
