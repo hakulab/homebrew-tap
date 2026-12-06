@@ -3,9 +3,9 @@
 class Kiln < Formula
   desc "Fast static site generator written in Rust"
   homepage "https://github.com/hakulab/kiln"
-  url "https://github.com/hakulab/kiln/releases/download/v1.0.1/kiln-extended-x86_64-unknown-linux-gnu.tar.gz"
+  url "https://github.com/hakulab/kiln/archive/refs/tags/v1.1.0.tar.gz"
   version "1.0.1"
-  sha256 "69c6f474322987d0d1592d1193158076fccc982d5211ebf5122996c747a34406"
+  sha256 "51c0a545b86cc4873622f6960682701e79514efb24c53f4bee5d953cbf47fd86"
   license "MIT"
 
   depends_on "dav1d"
