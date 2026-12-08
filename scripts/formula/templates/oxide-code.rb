@@ -24,11 +24,14 @@ class OxideCode < Formula
   end
 
   def install
-    bin.install "ox"
+    bin.install "ox", "ox-plugin-compaction", "ox-plugin-mcp", "ox-plugin-stats"
     doc.install "LICENSE", "THIRD-PARTY-NOTICES"
   end
 
   test do
     assert_match version.to_s, shell_output("#{bin}/ox --version")
+    assert_predicate bin/"ox-plugin-compaction", :executable?
+    assert_predicate bin/"ox-plugin-mcp", :executable?
+    assert_predicate bin/"ox-plugin-stats", :executable?
   end
 end
