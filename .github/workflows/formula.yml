@@ -27,7 +27,7 @@ jobs:
           fetch-depth: 0
 
       - name: Set up Nix
-        uses: hakulab/devkit/.github/actions/setup-nix@v5
+        uses: hakulab/devkit/.github/actions/setup-nix@v6
 
       - name: Put Homebrew on PATH
         if: runner.os == 'Linux'
