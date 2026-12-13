@@ -12,6 +12,9 @@ jobs:
     name: Formula Check (${{ matrix.runner }})
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 20
+    permissions:
+      contents: read
+      id-token: write
     env:
       HOMEBREW_NO_AUTO_UPDATE: '1'
       HOMEBREW_NO_INSTALL_CLEANUP: '1'
@@ -27,7 +30,7 @@ jobs:
           fetch-depth: 0
 
       - name: Set up Nix
-        uses: hakulab/devkit/.github/actions/setup-nix@v6
+        uses: hakulab/devkit/.github/actions/setup-nix@v7
 
       - name: Put Homebrew on PATH
         if: runner.os == 'Linux'
