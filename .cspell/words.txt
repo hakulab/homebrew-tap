@@ -1,4 +1,3 @@
-cachix
 devkit
 direnv
 hakula
