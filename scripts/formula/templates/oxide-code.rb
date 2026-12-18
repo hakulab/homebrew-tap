@@ -24,14 +24,25 @@ class OxideCode < Formula
   end
 
   def install
-    bin.install "ox", "ox-plugin-compaction", "ox-plugin-mcp", "ox-plugin-stats"
+    bin.install "ox",
+                "ox-plugin-compaction",
+                "ox-plugin-guard",
+                "ox-plugin-mcp",
+                "ox-plugin-stats",
+                "ox-plugin-statusline",
+                "ox-plugin-tools"
+    (share/"ox").install "packages"
     doc.install "LICENSE", "THIRD-PARTY-NOTICES"
   end
 
   test do
     assert_match version.to_s, shell_output("#{bin}/ox --version")
     assert_predicate bin/"ox-plugin-compaction", :executable?
+    assert_predicate bin/"ox-plugin-guard", :executable?
     assert_predicate bin/"ox-plugin-mcp", :executable?
     assert_predicate bin/"ox-plugin-stats", :executable?
+    assert_predicate bin/"ox-plugin-statusline", :executable?
+    assert_predicate bin/"ox-plugin-tools", :executable?
+    assert_path_exists share/"ox/packages/default/package.toml"
   end
 end

@@ -13,6 +13,7 @@ patchelf
 pkgs
 shellcheck
 shfmt
+statusline
 substituters
 testpath
 unmatch
