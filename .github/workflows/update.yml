@@ -45,7 +45,7 @@ jobs:
           token: ${{ steps.app-token.outputs.token }}
 
       - name: Set up Nix
-        uses: hakulab/devkit/.github/actions/setup-nix@v8
+        uses: hakulab/devkit/.github/actions/setup-nix@v9
 
       - name: Open formula PR
         env:
