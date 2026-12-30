@@ -3,9 +3,9 @@
 class OxideCode < Formula
   desc "Terminal-based AI coding assistant written in Rust"
   homepage "https://github.com/hakulab/oxide-code"
-  url "https://github.com/hakulab/oxide-code/releases/download/v0.3.0/oxide-code-x86_64-unknown-linux-gnu.tar.gz"
-  version "0.3.0"
-  sha256 "99471e0e4bbcde3a88bb62a7eb5fa549f03019e9e5da11ddfdb9adf7fb699580"
+  url "https://github.com/hakulab/oxide-code/releases/download/v0.4.0/oxide-code-x86_64-unknown-linux-gnu.tar.gz"
+  version "0.4.0"
+  sha256 "3a7fdf87f8bc16bae299fe70ba4d5e313098e46993849f804ff0f74023d7dbc0"
   license "MIT"
 
   # Every platform needs a URL for the arch requirements below to load and report.
@@ -14,8 +14,8 @@ class OxideCode < Formula
     depends_on macos: :monterey
 
     on_arm do
-      url "https://github.com/hakulab/oxide-code/releases/download/v0.3.0/oxide-code-aarch64-apple-darwin.tar.gz"
-      sha256 "9475628447f54d638ddc983824bb2f57d90f237edb3ec6e25ca49dd6e7adf688"
+      url "https://github.com/hakulab/oxide-code/releases/download/v0.4.0/oxide-code-aarch64-apple-darwin.tar.gz"
+      sha256 "2aa069a684da1df69e26d9ff6a196bfb65aca09cb90a5edd50fb85cabd213312"
     end
   end
 
